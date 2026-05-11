@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+dist/
+build/
+.env
+
+# C++ Build Artifacts
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+engine/bin/
+engine/build/
